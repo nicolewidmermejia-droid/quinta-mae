@@ -318,6 +318,30 @@ header .r a.lang{display:inline-flex;align-items:center;justify-content:center;m
 </section>
 
 <style>
+#ahorro{background:var(--oat);text-align:center}
+#ahorro .lead{max-width:620px;margin:-20px auto 40px;color:var(--soft)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:900px;margin:0 auto}
+.stats div{background:var(--paper);border-radius:28px;padding:34px 24px}
+.stats b{display:block;font:400 clamp(56px,7vw,92px)/1 "Instrument Serif",serif;color:var(--olive)}
+.stats div+div b{font-size:clamp(40px,4.6vw,60px);line-height:1.15}
+.stats span{display:block;margin-top:10px;font:500 12px Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+#ahorro .foot{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:32px}
+#ahorro .note{max-width:560px}
+@media(max-width:700px){.stats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="ahorro" aria-label="Lo que ahorras">
+  <div class="wrap">
+    <div class="ttl"><h2>Lo que ahorras</h2><span class="script">reservando directo</span></div>
+    <p class="lead">Reservar directo con nosotros, sin comisiones ni tarifa de servicio, sale bastante más barato que en Airbnb, sobre todo en fin de semana.</p>
+    <div class="stats">
+      <div><b>~40%</b><span>menos, aproximadamente, en un fin de semana</span></div>
+      <div><b>$3,500 a $7,000</b><span>que te ahorras por fin de semana</span></div>
+    </div>
+    <div class="foot"><a class="btn" href="#reservar">Reserva directo</a><p class="note">Comparado con el total de Airbnb para esta misma casa y 4 huéspedes, en fines de semana.</p></div>
+  </div>
+</section>
+
+<style>
 #resenas{background:var(--cocoa);color:#efe6d4;padding-inline:0}
 #resenas h2{color:#fff}
 #resenas .ttl .script{color:var(--butter)}
@@ -375,6 +399,8 @@ header .r a.lang{display:inline-flex;align-items:center;justify-content:center;m
 .sum table{width:100%;border-collapse:collapse;font-size:15px}
 .sum td{padding:5px 0}.sum td:last-child{text-align:right;white-space:nowrap}
 .sum tr.tot td{border-top:1px solid var(--ink);padding-top:10px;font-weight:600;font-size:18px}
+.sum tr.cmp td{color:var(--soft);padding-top:12px;border-top:1px dashed var(--line)}
+.sum tr.save td{color:var(--olive);font-weight:700;font-size:17px}
 .sum .msg{color:var(--soft);margin:0}
 .acts{display:flex;gap:10px;flex-wrap:wrap}
 #wa-fallback{font-size:14px;color:var(--soft);margin:0}
@@ -537,7 +563,8 @@ const CFG={
   minNights:2,
   maxGuests:6,
   weekDiscount:0,                     // descuento a partir de 7 noches (0 = sin descuento)
-  platformMarkup:0.18,                // cuánto más cuesta aprox. en plataformas (para la comparación)
+  platformWeekday:3500,               // aprox. por noche en Airbnb entre semana (similar a la tarifa directa)
+  platformWeekend:5500,               // aprox. por noche en Airbnb viernes y sábado (estimación conservadora)
   // Noches ocupadas [primera, última], tomadas del calendario de Airbnb el 21 de diciembre de 2026.
   busy:[['2026-12-21','2026-12-26'],['2026-12-28','2027-01-04'],['2027-01-07','2027-01-10'],['2027-01-14','2027-01-18'],['2027-03-18','2027-03-21']],
   openUntil:'2027-04-30',            // última noche que se puede reservar por ahora
@@ -545,14 +572,14 @@ const CFG={
 };
 const STRIP1=['Quinta Mae','Tepoztlán, Morelos','Alberca climatizada','Hasta 6 huéspedes','Se aceptan mascotas','Reserva directo'];
 const STRIP2=['Reserva enseguida y evita cargos adicionales de plataformas','Quinta Mae, una casa para desconectar en el Pueblo Mágico de Tepoztlán'];
-const FEATS=[['users','Espacio para convivir','Dos recámaras, sala de TV con sofá cama y 2.5 baños para hasta 6 personas.'],['waves','Días de alberca','Alberca climatizada con vista, dos terrazas a su lado y asadores para comer afuera.'],['paw-print','Mascotas bienvenidas','Se aceptan mascotas. En la casa viven Malta y Lucas, dos perros muy amigables; avísanos al reservar si llevas al tuyo.']];
+const FEATS=[['users','Espacio para convivir','Dos recámaras, sala de TV con sofá cama individual y 2.5 baños para hasta 6 personas.'],['waves','Días de alberca','Alberca climatizada con vista, dos terrazas a su lado y asadores para comer afuera.'],['paw-print','Mascotas bienvenidas','Se aceptan mascotas. En la casa viven Malta y Lucas, dos perros muy amigables; avísanos al reservar si llevas al tuyo.']];
 const MOMENTS=[
   {k:'Mañana',when:'por la mañana',t:'Café en la terraza',p:'Empieza el día con un café en la terraza, entre el jardín y los muros de piedra. Desayuna al sol, lee un rato o simplemente quédate mirando los cerros.',a:['patio','Patio empedrado con mesa de herrería junto al jardín'],b:['estanque','Estanque con nenúfares entre plantas y piedra volcánica']},
   {k:'Tarde',when:'por la tarde',t:'Alberca, asador y jardín',p:'Prende el asador, date un chapuzón en la alberca climatizada, arma un partido en el jardín o juega ping pong y básquetbol. Cuando baje el sol, las terrazas del frente tienen hamacas para descansar entre plantas y piedra volcánica.',a:['alberca-sol','Alberca climatizada rodeada de árboles bajo el cielo azul'],b:['jardin','Jardín de pasto con portería de fútbol entre muros de piedra']},
   {k:'Noche',when:'por la noche',t:'Cena bajo las vigas',p:'La sala y el comedor tienen muros de piedra y techos de madera, con una cocina equipada para cocinar en grupo. Después, una película en la sala de TV y a dormir en la recámara, con su balcón y vista a la naturaleza.',a:['sala-comedor','Sala y comedor con muros de piedra volcánica y techo de vigas'],b:['recamara-1','Recámara con cama king y vigas de madera']}
 ];
 const FACTS=[[6,'huéspedes'],[2,'recámaras'],[4,'camas'],['2.5','baños']];
-const BEDS=[['bed-double','Recámara 1','1 cama king'],['bed-single','Recámara 2','3 camas individuales'],['sofa','Sala de TV','Sofá cama queen']];
+const BEDS=[['bed-double','Recámara 1','1 cama king'],['bed-single','Recámara 2','3 camas individuales'],['sofa','Sala de TV','Sofá cama individual']];
 const AMEN=[['waves','Alberca climatizada con vista panorámica'],['sun','Dos terrazas junto a la alberca'],['armchair','Dos terrazas al frente con hamacas'],['trees','Jardines y vista al valle y la montaña'],['flame','Asadores'],['trophy','Canasta de básquetbol y ping pong'],['cooking-pot','Cocina equipada'],['wifi','Wifi y área de trabajo'],['car','Estacionamiento gratuito dentro de la casa para hasta 3 coches'],['paw-print','Se aceptan mascotas; en la casa viven Malta y Lucas, dos perros que te harán sentir en casa'],['tv','Sala de TV'],['cctv','Cámaras de seguridad solo en el exterior']];
 const GAL=[['alberca-sol','Alberca climatizada'],['alberca-tarde','La alberca al atardecer'],['casa','Terraza techada junto a la alberca'],['sala-comedor','Sala y comedor'],['cocina','Cocina equipada'],['recamara-1','Recámara 1'],['recamara-2','Recámara 2'],['bano-1','Baño completo 1'],['bano-2','Baño completo 2'],['sala-tv','Sala de TV'],['rincon','Rincón de lectura'],['patio','Patio empedrado'],['estanque','Estanque con nenúfares'],['jardin','Jardín'],['fachada','Fachada de piedra'],['entrada','Entrada a la casa']];
 const REVS=[["Paola", "Ciudad de México", "agosto de 2026", "Estuvimos muy a gusto en casa de Carlos, justo por lo que la elegimos: tranquilidad y privacidad rodeada de mucha vegetación, la alberca templada es otro súper plus."], ["Silvia", "Ciudad de México", "noviembre de 2026", "Los jardines están super bien cuidados y la alberca estaba climatizada (sin costo como en otros alojamientos) La alberca es la estrella del lugar."], ["Lorena", "Huésped en Airbnb", "julio de 2026", "La casa es tal cual se muestra en las fotos. Tiene un jardín padrísimo donde puedes pasar unos días muy agradables en familia."], ["Blanca", "Ciudad de México", "marzo de 2026", "Totalmente les recomiendo este hospedaje, y más si van a boda en Xolatlaco, literal estábamos a 3 minutos del lugar."], ["Farid", "Ciudad de México", "febrero de 2026", "La casa es muy amplia y todo está impecable. Las áreas exteriores también nos encantaron porque nuestra perrita pudo jugar a mas no poder."], ["Gabriela", "Ciudad López Mateos", "abril de 2026", "Fue la mejor elección para festejar mi cumpleaños en compañía de mis seres queridos."], ["Jose", "Santiago de Querétaro", "octubre de 2026", "Muy linda casa, con una vegetación espectacular, muy bonita alberca."]]; // reseñas reales de Airbnb, textuales
@@ -579,14 +606,14 @@ const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smoot
 function quote(a,b){
   if(!a||!b||b<=a)return{err:'Elige una fecha de salida posterior a la llegada.'};
   if(a<today)return{err:'La fecha de llegada ya pasó.'};
-  let nights=0,base=0,clash=null;
-  for(let d=new Date(a);d<b;d=addD(d,1)){nights++;const w=d.getDay();base+=(w===5||w===6)?CFG.weekend:CFG.weekday;if(busy.has(key(d))&&!clash)clash=d}
+  let nights=0,base=0,plat=0,clash=null;
+  for(let d=new Date(a);d<b;d=addD(d,1)){nights++;const w=d.getDay();base+=(w===5||w===6)?CFG.weekend:CFG.weekday;plat+=(w===5||w===6)?CFG.platformWeekend:CFG.platformWeekday;if(busy.has(key(d))&&!clash)clash=d}
   if(clash)return{err:`La noche del ${fmt(clash)} ya está ocupada. Prueba otras fechas.`};
   if(CFG.openUntil&&addD(b,-1)>parse(CFG.openUntil))return{err:`Por ahora recibimos reservas hasta el ${parse(CFG.openUntil).toLocaleDateString('es-MX',{day:'numeric',month:'long',year:'numeric'})}. Para fechas posteriores, escríbenos por WhatsApp.`};
   if(nights<CFG.minNights)return{err:`La estancia mínima es de ${CFG.minNights} noches.`};
   const disc=nights>=7?base*CFG.weekDiscount:0;
   const total=base-disc+CFG.cleaning;
-  return{nights,base,disc,total,platform:total*(1+CFG.platformMarkup)};
+  return{nights,base,disc,total,platform:plat};
 }
 
 /* contenido */
@@ -605,7 +632,7 @@ $('p-list').innerHTML=[['Estancia mínima',CFG.minNights+' noches'],['Capacidad'
 $('minN').textContent=CFG.minNights;
 $('upd').textContent='Disponibilidad al '+CFG.updated;
 {const fri=addD(today,((5-today.getDay())+7)%7||7);const q=quote(fri,addD(fri,3));
- $('opt-direct').textContent=`${short(CFG.weekday)} por noche, sin tarifa de servicio. En un fin de semana largo te ahorras aprox. ${short(3*CFG.weekday*CFG.platformMarkup)} frente a las plataformas.`;}
+ $('opt-direct').textContent=`${short(CFG.weekday)} por noche, sin tarifa de servicio. En fin de semana sale alrededor de 40% más barato que en Airbnb.`;}
 const gOpts=Array.from({length:CFG.maxGuests},(_,i)=>`<option value="${i+1}">${i+1} ${i?'personas':'persona'}</option>`).join('');
 $('b-guests').innerHTML=gOpts;$('b-guests').value=Math.min(4,CFG.maxGuests);
 $('f-wa').textContent=CFG.phoneShown;$('f-wa').href=$('hx').href='https://wa.me/'+CFG.whatsapp;
@@ -659,7 +686,7 @@ function update(){
   if(!b){$('sum').innerHTML='<p class="msg">Ahora elige tu fecha de salida.</p>';wa.removeAttribute('href');msg='';return}
   const q=quote(a,b);
   if(q.err){$('sum').innerHTML=`<p class="msg">${q.err}</p>`;wa.removeAttribute('href');msg='';return}
-  $('sum').innerHTML=`<table><tr><td>${q.nights} noches (${fmt(a)} – ${fmt(b)})</td><td>${money(q.base)}</td></tr>${q.disc?`<tr><td>Descuento por semana</td><td>−${money(q.disc)}</td></tr>`:''}${CFG.cleaning?`<tr><td>Limpieza</td><td>${money(CFG.cleaning)}</td></tr>`:''}<tr class="tot"><td>Total</td><td>${money(q.total)}</td></tr><tr><td>Anticipo para apartar (50%)</td><td>${money(q.total/2)}</td></tr></table>`;
+  $('sum').innerHTML=`<table><tr><td>${q.nights} noches (${fmt(a)} – ${fmt(b)})</td><td>${money(q.base)}</td></tr>${q.disc?`<tr><td>Descuento por semana</td><td>−${money(q.disc)}</td></tr>`:''}${CFG.cleaning?`<tr><td>Limpieza</td><td>${money(CFG.cleaning)}</td></tr>`:''}<tr class="tot"><td>Total</td><td>${money(q.total)}</td></tr><tr><td>Anticipo para apartar (50%)</td><td>${money(q.total/2)}</td></tr>${q.platform-q.total>0?`<tr class="cmp"><td>Mismas fechas en Airbnb, aprox.</td><td>${money(q.platform)}</td></tr><tr class="save"><td>Ahorras reservando directo</td><td>${money(q.platform-q.total)}</td></tr>`:''}</table>`;
   const name=$('b-name').value.trim(),notes=$('b-notes').value.trim();
   msg=`Hola, quiero reservar Quinta Mae.\n\nLlegada: ${fmt(a)}\nSalida: ${fmt(b)}\nNoches: ${q.nights}\nHuéspedes: ${g}\nMascotas: ${$('b-pets').value}\nTotal estimado: ${money(q.total)}`+(name?`\nNombre: ${name}`:'')+(notes?`\nComentarios: ${notes}`:'');
   wa.href='https://wa.me/'+CFG.whatsapp+'?text='+encodeURIComponent(msg);
