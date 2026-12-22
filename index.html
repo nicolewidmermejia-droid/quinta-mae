@@ -9,7 +9,7 @@
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Parisienne&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Parisienne&family=Jost:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--oat:light-dark(#efe8da,#1c1915);--paper:light-dark(#f8f4eb,#15130f);--ink:light-dark(#3b342c,#eee7da);--soft:light-dark(#7b7164,#b4aa99);--olive:light-dark(#4b5440,#d6dcc4);--sage:#7d886b;--sage2:light-dark(#e2e3d3,#262a20);--cocoa:#2e261f;--butter:#f2c46d;--line:light-dark(#d8cdb9,#3a342b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -82,9 +82,9 @@ header .r a.lang{display:inline-flex;align-items:center;justify-content:center;m
 .hero .pre,.hero .post{-webkit-text-stroke:.5px currentColor;text-shadow:0 1px 3px rgba(10,6,2,.45),0 2px 16px rgba(10,6,2,.35)}
 
 
-.hero .pre{font-size:clamp(42px,5.4vw,68px);color:#fff;margin-bottom:-.08em}
+.hero .pre{font-size:clamp(42px,5.4vw,68px);color:#fff;margin-bottom:.2em}
 .hero h1{color:#fff;font-size:clamp(64px,11.5vw,170px);line-height:.92;text-transform:uppercase;letter-spacing:-.01em;margin:0;-webkit-text-stroke:1.2px currentColor}
-.hero .post{font-size:clamp(42px,5.6vw,74px);color:#fff;margin:.08em 0 28px}
+.hero .post{font-size:clamp(42px,5.6vw,74px);color:#fff;margin:.24em 0 28px}
 .hero .side{position:absolute;z-index:2;bottom:44px;font:500 12px/1.7 Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;display:grid;justify-items:center;gap:8px;max-width:150px}
 .hero .side.l{left:max(4vw,20px)}.hero .side.r{right:max(4vw,20px)}
 .hero .side b{font:400 34px/1 "Instrument Serif",serif;letter-spacing:0}
@@ -213,6 +213,7 @@ header .r a.lang{display:inline-flex;align-items:center;justify-content:center;m
 .price li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid rgba(255,255,255,.14);font-size:15px}
 .price li span:first-child{color:#c9bda8}
 .price .btn{width:100%}
+.price .season{margin:10px auto 0;font-size:13px;line-height:1.5;color:#c9bda8}
 .price .rate{margin:16px 0 0;font-size:14px;color:#c9bda8}
 .price .rate a{color:#fff}
 @media(max-width:940px){#casa .cols{grid-template-columns:minmax(0,1fr)}.price{position:static}}
@@ -230,6 +231,7 @@ header .r a.lang{display:inline-flex;align-items:center;justify-content:center;m
       <aside class="price" aria-label="Resumen de precio">
         <span class="script">reserva directo</span>
         <div class="big" id="p-big"></div>
+        <p class="season">Precio en temporada regular. Sujeto a cambios en temporada alta.</p>
         <ul id="p-list"></ul>
         <a class="btn" href="#reservar">Elegir fechas</a>
         <p class="rate">4.97 de 5 en 61 reseñas, <a id="air1" href="#" target="_blank" rel="noopener">ver en Airbnb</a></p>
@@ -351,7 +353,7 @@ header .r a.lang{display:inline-flex;align-items:center;justify-content:center;m
 .revs::-webkit-scrollbar{display:none}
 .revs blockquote{flex:0 0 min(84vw,380px);scroll-snap-align:start;margin:0;border:1px solid rgba(255,255,255,.28);padding:30px 28px;display:flex;flex-direction:column;gap:18px}
 .revs .ic{width:28px;height:28px;color:var(--butter)}
-.revs p{font:italic 400 23px/1.3 "Instrument Serif",serif;color:#fff;margin:0;flex:1}
+.revs p{font:italic 400 18px/1.6 Jost,sans-serif;color:#fff;margin:0;flex:1}
 .revs footer{background:none;font-size:14px;color:#c9bda8}
 .revs footer b{display:block;font:400 30px/1 "Parisienne",cursive;color:var(--butter);margin-bottom:4px}
 #resenas .end{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;align-items:center;padding:0 20px}
