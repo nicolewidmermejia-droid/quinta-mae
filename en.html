@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quinta Mae</title>
+<meta name="claude:search" content="English version of a boutique website for a stone house with a heated pool in Tepoztlán, Mexico, to book directly without platforms. Full-screen cover with condensed serif and handwritten script, scrolling text strips, framed photo collage, a morning-afternoon-evening tour, booking steps, recommended places, guest reviews, an availability calendar with price and a WhatsApp request. Oat, sage and brown tones with butter yellow accents, like a vacation rental cabin site.">
+<link rel="alternate" hreflang="es" href="index.html"><link rel="alternate" hreflang="en" href="en.html">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Mrs+Saint+Delafield&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--oat:light-dark(#efe8da,#1c1915);--paper:light-dark(#f8f4eb,#15130f);--ink:light-dark(#3b342c,#eee7da);--soft:light-dark(#7b7164,#b4aa99);--olive:light-dark(#4b5440,#d6dcc4);--sage:#7d886b;--sage2:light-dark(#e2e3d3,#262a20);--cocoa:#2e261f;--butter:#f2c46d;--line:light-dark(#d8cdb9,#3a342b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.7 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:.98;margin:0 0 .4em;color:var(--olive)}
+h2{font-size:clamp(44px,6.4vw,84px);text-transform:uppercase;letter-spacing:-.01em}
+h3{font-size:30px;line-height:1.05}
+.script{font-family:"Mrs Saint Delafield",cursive;font-weight:400;text-transform:none;letter-spacing:0;line-height:1;color:var(--sage)}
+p{margin:0 0 1em;max-width:58ch}a{color:inherit}img{max-width:100%}
+.band{padding:clamp(72px,9vw,130px) max(5vw,20px)}.wrap{max-width:1180px;margin:0 auto}
+.more{display:inline-flex;align-items:center;gap:6px;font:500 13px Jost,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+.more:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 28px;border-radius:999px;border:0;background:var(--butter);color:#2e261f;font:600 13px Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:filter .2s}
+.btn:hover{filter:brightness(1.05)}.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
+.polar{background:#fff;padding:10px 10px 12px;box-shadow:0 14px 30px -14px rgba(40,25,10,.45)}
+.polar img{display:block;width:100%;object-fit:cover}
+:focus-visible{outline:2px solid var(--butter);outline-offset:3px}
+.note{font-size:13px;color:var(--soft)}
+.ic{width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.18em}
+.marq{overflow:hidden;white-space:nowrap}
+.marq div{display:inline-flex;animation:mq 40s linear infinite}
+.marq span{padding-right:.6em}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:40;color:#fff;background:rgba(20,14,8,.5);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .3s,color .3s;text-shadow:0 1px 10px rgba(20,14,8,.35)}
+header.solid{text-shadow:none}
+header.solid{background:color-mix(in srgb,var(--oat) 94%,transparent);color:var(--ink);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header .in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;min-height:76px;padding:0 max(4vw,20px)}
+header nav{display:flex;gap:26px}
+header nav a,header .r a:not(.btn){font:500 12px Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;text-decoration:none}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 26px "Instrument Serif",serif}
+.logo img{width:42px;height:42px}
+header .r{display:flex;justify-content:flex-end;align-items:center;gap:22px}
+header .btn{min-height:40px;padding:0 20px;font-size:12px;background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
+header .r a.lang{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:40px;border-radius:999px;box-shadow:inset 0 0 0 1px currentColor;letter-spacing:.12em}
+@media(max-width:900px){header .in{grid-template-columns:auto 1fr}header nav,header .r a:not(.btn){display:none}header .logo{order:-1}}
+@media(max-width:900px){header .r a.lang{display:inline-flex}}
+</style>
+<header id="hdr">
+  <div class="in">
+    <nav aria-label="Sections">
+      <a href="#sobre">The house</a>
+      <a href="#dia">Experience</a>
+      <a href="#fotos">Photos</a>
+    </nav>
+    <a class="logo" href="#inicio"><img src="img/emblema.png" alt="" width="42" height="42">Quinta Mae</a>
+    <div class="r">
+      <a href="#ubicacion">Location</a>
+      <a href="#preguntas">FAQ</a>
+      <a class="lang" href="index.html" hreflang="es" lang="es" aria-label="Ver en español">ES</a>
+      <a class="btn" href="#reservar">Book</a>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;min-height:max(600px,100vh);display:grid;place-items:end center;text-align:center;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(30,22,14,.9),rgba(30,22,14,.72) 70%),linear-gradient(180deg,rgba(30,22,14,.65),rgba(30,22,14,.15) 25%,rgba(30,22,14,.15) 70%,rgba(30,22,14,.65))}
+.hero .c,.hero .side{text-shadow:0 1px 4px rgba(20,14,8,.4),0 2px 24px rgba(20,14,8,.3)}
+.hero .c{position:relative;z-index:1;padding:110px 20px clamp(56px,7vh,80px)}
+.hero .c::before{content:"";position:absolute;inset:12% -6% 18%;z-index:-1;background:radial-gradient(closest-side,rgba(20,14,8,.55),rgba(20,14,8,0));filter:blur(12px);pointer-events:none}
+.hero .pre,.hero .post{-webkit-text-stroke:1.3px currentColor;text-shadow:0 1px 3px rgba(10,6,2,.45),0 2px 16px rgba(10,6,2,.35)}
+
+
+.hero .pre{font-size:clamp(50px,6.4vw,82px);color:#fff;margin-bottom:-.08em}
+.hero h1{color:#fff;font-size:clamp(64px,11.5vw,170px);line-height:.92;text-transform:uppercase;letter-spacing:-.01em;margin:0;-webkit-text-stroke:1.2px currentColor}
+.hero .post{font-size:clamp(50px,6.8vw,90px);color:#fff;margin:.08em 0 28px}
+.hero .side{position:absolute;z-index:1;bottom:44px;font:500 12px/1.7 Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;display:grid;justify-items:center;gap:8px;max-width:150px}
+.hero .side.l{left:max(4vw,20px)}.hero .side.r{right:max(4vw,20px)}
+.hero .side b{font:400 34px/1 "Instrument Serif",serif;letter-spacing:0}
+.hero .btn{margin-top:clamp(40px,6vh,64px);background:var(--sage);color:#fff;min-height:56px;padding:0 34px;font-size:14px;text-shadow:none;box-shadow:0 12px 30px -10px rgba(0,0,0,.6)}
+.strip{background:#4b5440;color:#f3ecdc;font:500 12px Jost,sans-serif;letter-spacing:.22em;text-transform:uppercase;padding:14px 0}
+@media(max-width:900px){.hero .side{display:none}}
+</style>
+<section id="inicio" aria-label="Home">
+  <div class="hero">
+    <img src="img/alberca-terraza.jpg" alt="Quinta Mae pool in front of the house, with a covered terrace and loungers" fetchpriority="high">
+    <div class="side l"><i data-ic="map-pin"></i>Colonia del Carmen, Tepoztlán</div>
+    <div class="c">
+      <p class="script pre">Welcome to</p>
+      <h1>Quinta Mae</h1>
+      <p class="script post">your Tepoztlán getaway</p>
+      <a class="btn" href="#reservar">Book your stay</a>
+    </div>
+    <div class="side r"><b>4.97</b>On Airbnb, 61 reviews</div>
+  </div>
+  <div class="strip marq" aria-hidden="true"><div id="strip1"></div></div>
+</section>
+
+<style>
+#sobre{background:var(--oat)}
+.ttl{display:flex;align-items:flex-end;justify-content:center;flex-wrap:wrap;gap:0 18px;text-align:center;margin-bottom:clamp(36px,5vw,64px)}
+.ttl h2{margin:0}
+.ttl .script{font-size:clamp(46px,5.6vw,76px);margin:0 0 -.15em}
+.collage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+.collage .c1{display:grid;gap:22px;padding-top:40px}
+.collage .c3{display:grid;gap:22px;padding-top:110px}
+.collage .c1 p{text-align:right;margin-left:auto}
+.collage .tall img{aspect-ratio:3/4}
+.collage .sq img{aspect-ratio:4/3}
+.collage p{font-size:15.5px;color:var(--ink)}
+.collage .go{text-align:right;margin-top:28px}
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(56px,7vw,96px);padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--line);text-align:center}
+.feats div{padding:0 clamp(16px,3vw,40px)}
+.feats div+div{border-left:1px solid var(--line)}
+.feats .ic{width:26px;height:26px;color:var(--sage)}
+.feats h3{font-family:"Mrs Saint Delafield",cursive;font-size:44px;color:var(--olive);margin:8px 0 6px}
+.feats p{font-size:15px;color:var(--soft);margin:0 auto}
+@media(max-width:860px){.collage{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.collage .tall{grid-column:1/-1;grid-row:1}.collage .c1,.collage .c3{padding-top:0}.collage .c1 p{text-align:left;margin-left:0}.feats{grid-template-columns:minmax(0,1fr);gap:36px}.feats div+div{border:0}}
+</style>
+<section class="band" id="sobre">
+  <div class="wrap">
+    <div class="ttl"><h2>About the house</h2><span class="script">Quinta Mae</span></div>
+    <div class="collage">
+      <div class="c1">
+        <figure class="polar sq" style="margin:0;rotate:-2deg"><img src="img/recamara-1.jpg" alt="Bedroom with a king bed, wooden beams and warm light" loading="lazy"></figure>
+        <p>A stone house in Colonia del Carmen, surrounded by greenery and mountains, about a 15-minute drive from downtown Tepoztlán.</p>
+      </div>
+      <figure class="polar tall" style="margin:0"><img src="img/alberca-sol.jpg" alt="Heated pool surrounded by trees under a blue sky" loading="lazy"></figure>
+      <div class="c3">
+        <p>A terrace with a view, gardens and a heated pool with panoramic views. The whole house is yours, whether you come to unwind or to stay close to a wedding in the area.</p>
+        <figure class="polar sq" style="margin:0;rotate:2deg"><img src="img/jardin.jpg" alt="Lawn garden between stone walls and greenery" loading="lazy"></figure>
+      </div>
+    </div>
+    <p class="go"><a class="more" href="#casa">See the house <i data-ic="chevron-right"></i></a></p>
+    <div class="feats" id="feats"></div>
+  </div>
+</section>
+
+<style>
+.vive{position:relative;min-height:clamp(480px,78vh,760px);display:grid;place-items:center;overflow:hidden}
+.vive>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vive::before{content:"";position:absolute;inset:0;background:rgba(30,22,14,.4)}
+.vive .w{text-shadow:0 2px 24px rgba(20,14,8,.4)}
+.vive .row{position:relative;z-index:1;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:clamp(16px,4vw,56px);width:100%;max-width:1180px;padding:0 20px}
+.vive .w{font:400 clamp(40px,6vw,86px)/.95 "Instrument Serif",serif;text-transform:uppercase;color:#fff;text-align:right}
+.vive .w+.polar+.w{text-align:left}
+.vive .polar{width:clamp(180px,24vw,300px);rotate:2deg}
+.vive .polar img{aspect-ratio:4/5}
+@media(max-width:640px){.vive .row{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.vive .w,.vive .w+.polar+.w{text-align:center}}
+</style>
+<section class="vive" aria-label="Slow living">
+  <img src="img/alberca-tarde.jpg" alt="" loading="lazy">
+  <div class="row">
+    <p class="w">Slow</p>
+    <figure class="polar" style="margin:0"><img src="img/casa.jpg" alt="Covered terrace by the pool" loading="lazy"></figure>
+    <p class="w">down</p>
+  </div>
+</section>
+
+<style>
+#dia .tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+#dia .tabs button{min-height:46px;min-width:130px;padding:0 22px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px Jost,sans-serif;cursor:pointer}
+#dia .tabs button[aria-selected=true]{background:var(--sage);border-color:var(--sage);color:#fff}
+.moment{background:var(--sage);color:#f5f1e6;border-radius:30px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.moment h3{color:#fff;font-size:clamp(34px,3.6vw,46px)}
+.moment .when{font:400 46px/1 "Mrs Saint Delafield",cursive;color:var(--butter);margin:0 0 6px}
+.moment p{color:#eee8db}
+.moment .ph{position:relative}
+.moment .ph img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.moment .ph .polar{position:absolute;width:38%;right:-3%;bottom:-10%;rotate:3deg}
+.moment .ph .polar img{border-radius:0;aspect-ratio:1}
+@media(max-width:820px){.moment{grid-template-columns:minmax(0,1fr)}.moment .ph .polar{display:none}}
+@media(max-width:520px){#dia .tabs{flex-wrap:nowrap;gap:6px}#dia .tabs button{min-width:0;flex:1;padding:0 10px}}
+</style>
+<section class="band" id="dia">
+  <div class="wrap">
+    <div class="ttl"><h2>A day at</h2><span class="script">Quinta Mae</span></div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="moment" role="tabpanel" id="moment" aria-live="polite"></div>
+  </div>
+</section>
+
+<style>
+#casa{background:var(--oat)}
+#casa .cols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(28px,5vw,72px);align-items:start}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 30px}
+.facts b{display:block;font:400 clamp(46px,5vw,64px)/1 "Instrument Serif",serif;color:var(--olive)}
+.facts span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:30px}
+.cards div{background:var(--paper);border-radius:20px;padding:20px}
+.cards .ic{display:block;width:26px;height:26px;color:var(--sage);margin-bottom:10px}
+.cards b{display:block;font:400 24px/1.1 "Instrument Serif",serif;color:var(--olive)}
+.cards span{font-size:15px;color:var(--soft)}
+.amen{list-style:none;margin:0;padding:24px;background:var(--sage2);border-radius:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
+.amen li{display:flex;gap:12px;align-items:center;font-size:15.5px}
+.amen .ic{width:20px;height:20px;color:var(--sage)}
+.price{position:sticky;top:96px;background:var(--cocoa);color:#efe6d4;border-radius:28px;padding:30px;text-align:center}
+.price .script{color:var(--butter);font-size:46px}
+.price .big{font:400 64px/1 "Instrument Serif",serif;color:#fff;margin:4px 0}
+.price .big small{display:block;font:500 12px Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#c9bda8;margin-top:6px}
+.price ul{list-style:none;padding:0;margin:22px 0 24px;text-align:left}
+.price li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid rgba(255,255,255,.14);font-size:15px}
+.price li span:first-child{color:#c9bda8}
+.price .btn{width:100%}
+.price .rate{margin:16px 0 0;font-size:14px;color:#c9bda8}
+.price .rate a{color:#fff}
+@media(max-width:940px){#casa .cols{grid-template-columns:minmax(0,1fr)}.price{position:static}}
+@media(max-width:600px){.cards div{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center;padding:14px 18px}.cards .ic{grid-row:span 2;margin:0}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.cards,.amen{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="casa">
+  <div class="wrap">
+    <div class="ttl"><h2>The house</h2><span class="script">all to yourselves</span></div>
+    <div class="cols">
+      <div>
+        <div class="facts" id="facts"></div>
+        <div class="cards" id="beds"></div>
+        <ul class="amen" id="amen"></ul>
+      </div>
+      <aside class="price" aria-label="Price summary">
+        <span class="script">book direct</span>
+        <div class="big" id="p-big"></div>
+        <ul id="p-list"></ul>
+        <a class="btn" href="#reservar">Choose dates</a>
+        <p class="rate">4.97 out of 5 from 61 reviews, <a id="air1" href="#" target="_blank" rel="noopener">see on Airbnb</a></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<style>
+#fotos{padding-inline:0}
+#fotos .ttl{padding:0 20px}
+.gal{--w:min(580px,74vw);display:flex;align-items:center;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px calc(50% - var(--w) / 2);scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{position:relative;flex:0 0 var(--w);margin:0;scroll-snap-align:center;transform:scale(.8);opacity:.7;transition:transform .45s ease,opacity .45s ease}
+.gal figure.on{transform:none;opacity:1;z-index:1}
+.gal button{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;border-radius:22px;overflow:hidden}
+.gal figure.on button{cursor:zoom-in}
+.gal img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.gal .badge{position:absolute;right:-28px;top:50%;width:56px;height:56px;margin-top:-28px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;border:4px solid var(--paper);opacity:0;transition:opacity .3s}
+.gal .badge .ic{width:24px;height:24px}
+.gal figure.on .badge{opacity:1}
+.gcap{text-align:center;padding:8px 20px 18px;max-width:none;margin:0}
+.gcap b{display:block;font:400 34px/1.1 "Mrs Saint Delafield",cursive;color:var(--olive)}
+.gcap span{font:500 12px Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+@media(max-width:640px){.gal{--w:80vw;gap:10px}.gal .badge{right:-14px;width:46px;height:46px;margin-top:-23px}}
+.gnav{display:flex;justify-content:center;gap:10px}
+.gnav button,.lb button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:20px;cursor:pointer}
+.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100%;margin:0}
+.lb::backdrop{background:rgba(30,22,14,.94)}
+.lb[open]{display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:center;gap:12px;padding:16px}
+.lb img{max-width:100%;max-height:100%;object-fit:contain}
+.lb .bar{display:flex;align-items:center;gap:12px;color:#fff}
+.lb .bar span{min-width:14ch;text-align:center}
+</style>
+<section class="band" id="fotos" aria-label="House photos">
+  <div class="ttl"><h2>Tour the house</h2><span class="script">in photos</span></div>
+  <div class="gal" id="gal" tabindex="0" aria-label="Photo gallery"></div>
+  <p class="gcap" aria-live="polite"><b id="gcap-t"></b><span id="gcap-n"></span></p>
+  <div class="gnav"><button type="button" id="g-prev" aria-label="Previous photos">‹</button><button type="button" id="g-next" aria-label="Next photos">›</button></div>
+  <dialog class="lb" id="lb" aria-label="Enlarged photo">
+    <img id="lb-img" alt="">
+    <div class="bar"><button type="button" id="lb-prev" aria-label="Previous photo">‹</button><span id="lb-cap"></span><button type="button" id="lb-next" aria-label="Next photo">›</button><button type="button" id="lb-x" aria-label="Close">×</button></div>
+  </dialog>
+</section>
+
+<style>
+.how{position:relative;color:#f2eadb;overflow:hidden}
+.how>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.how::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(30,22,15,.5),rgba(30,22,15,.68))}
+.how h2{text-shadow:0 2px 24px rgba(20,14,8,.5)}
+.how .wrap{position:relative;z-index:2}
+.how h2{color:#fff;text-align:center;margin-bottom:clamp(36px,5vw,56px)}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.opts div{background:rgba(30,22,15,.7);border:1px solid rgba(255,255,255,.45);padding:30px 26px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+.opts h3{font:500 13px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#fff;margin:0}
+.opts .script{font-size:40px;color:var(--butter)}
+.opts p{font-size:15px;color:#ebe3d4;margin:0;flex:1}
+.opts .more{color:#fff;margin-top:8px}
+@media(max-width:860px){.opts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how" id="como" aria-label="How to book">
+  <img src="img/tepozteco.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <h2>How to book:</h2>
+    <div class="opts">
+      <div class="best">
+        <h3>Book direct</h3>
+        <span class="script">the best rate</span>
+        <p id="opt-direct"></p>
+        <a class="more" href="#reservar">Book here <i data-ic="chevron-right"></i></a>
+      </div>
+      <div>
+        <h3>Send your request</h3>
+        <span class="script">on WhatsApp</span>
+        <p>Pick your dates on the calendar and send us the ready-made message with nights, guests and total.</p>
+        <a class="more" id="hx" href="#" target="_blank" rel="noopener">Message us <i data-ic="chevron-right"></i></a>
+      </div>
+      <div>
+        <h3>Hold your dates</h3>
+        <span class="script">with a deposit</span>
+        <p>We confirm availability and send you the details for the 50% deposit by bank transfer.</p>
+        <a class="more" href="#preguntas">FAQ <i data-ic="chevron-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#resenas{background:var(--cocoa);color:#efe6d4;padding-inline:0}
+#resenas h2{color:#fff}
+#resenas .ttl .script{color:var(--butter)}
+#resenas .score{display:flex;justify-content:center;align-items:baseline;gap:12px;margin:-30px 0 36px;padding:0 20px;flex-wrap:wrap;text-align:center}
+#resenas .score b{font:400 54px/1 "Instrument Serif",serif;color:#fff}
+#resenas .score span{font:500 12px Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#c9bda8}
+.revs{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px max(5vw,20px) 24px;scroll-padding-inline:max(5vw,20px);scrollbar-width:none}
+.revs::-webkit-scrollbar{display:none}
+.revs blockquote{flex:0 0 min(84vw,380px);scroll-snap-align:start;margin:0;border:1px solid rgba(255,255,255,.28);padding:30px 28px;display:flex;flex-direction:column;gap:18px}
+.revs .ic{width:28px;height:28px;color:var(--butter)}
+.revs p{font:italic 400 23px/1.3 "Instrument Serif",serif;color:#fff;margin:0;flex:1}
+.revs footer{background:none;font-size:14px;color:#c9bda8}
+.revs footer b{display:block;font:400 34px/1 "Mrs Saint Delafield",cursive;color:var(--butter);margin-bottom:4px}
+#resenas .end{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;align-items:center;padding:0 20px}
+#resenas .end button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:20px;cursor:pointer}
+#resenas .end .more{color:#fff;margin-left:10px}
+</style>
+<section class="band" id="resenas" aria-label="Guest reviews">
+  <div class="ttl"><h2>What our</h2><span class="script">guests say</span></div>
+  <div class="score"><b>4.97</b><span>out of 5 from 61 Airbnb reviews · translated from Spanish</span></div>
+  <div class="revs" id="revs" tabindex="0" aria-label="Reviews"></div>
+  <div class="end"><button type="button" id="r-prev" aria-label="Previous reviews">‹</button><button type="button" id="r-next" aria-label="Next reviews">›</button><a class="more" id="air3" href="#" target="_blank" rel="noopener">Read all 61 reviews on Airbnb <i data-ic="chevron-right"></i></a></div>
+</section>
+
+<style>
+#reservar{background:var(--oat)}
+#reservar .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end;margin-bottom:40px}
+#reservar .top .ttl{justify-content:flex-start;text-align:left;margin:0 0 14px}
+.rules{display:grid;gap:12px;font-size:15px;color:var(--soft)}
+.rules div{display:flex;gap:12px}.rules .ic{color:var(--sage);margin-top:4px}
+.rules b{color:var(--ink);font-weight:600}
+#reservar .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,3vw,36px);align-items:start}
+.cal,.form{background:var(--paper);border-radius:28px;padding:clamp(18px,2.6vw,30px)}
+.cal-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.cal-head b{font:400 30px "Instrument Serif",serif;color:var(--olive)}
+.cal-head button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:18px;cursor:pointer}
+.months{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.month h4{margin:0 0 10px;font:500 12px Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;text-align:center}
+.days .wd{font-size:13px;color:var(--soft);padding:4px 0}
+.days button{aspect-ratio:1;min-height:36px;border:0;border-radius:50%;background:transparent;color:var(--ink);font:15px Jost,sans-serif;cursor:pointer}
+.days button:hover:not(:disabled){background:var(--sage2)}
+.days button:disabled{color:var(--soft);opacity:.4;cursor:not-allowed}
+.days button.busy{text-decoration:line-through;opacity:.5}
+.days button.closed{opacity:.35}
+.days button.inr{background:var(--sage2);border-radius:0}
+.days button.sel{background:var(--sage);color:#fff}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:14px}
+.form{display:grid;gap:16px}
+.form label{display:grid;gap:6px;font:500 12px Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.form input,.form select,.form textarea{min-height:52px;border-radius:14px;border:1px solid var(--line);padding:10px 14px;font:16px Jost,sans-serif;letter-spacing:0;text-transform:none;background:var(--paper);color:var(--ink)}
+.form textarea{min-height:92px;resize:vertical}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.sum{background:var(--sage2);border-radius:16px;padding:18px 20px}
+.sum table{width:100%;border-collapse:collapse;font-size:15px}
+.sum td{padding:5px 0}.sum td:last-child{text-align:right;white-space:nowrap}
+.sum tr.tot td{border-top:1px solid var(--ink);padding-top:10px;font-weight:600;font-size:18px}
+.sum .msg{color:var(--soft);margin:0}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+#wa-fallback{font-size:14px;color:var(--soft);margin:0}
+@media(max-width:900px){#reservar .grid,#reservar .top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.months{grid-template-columns:minmax(0,1fr)}.months .month:nth-child(2){display:none}.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="reservar">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <div class="ttl"><h2>Book</h2><span class="script">direct</span></div>
+        <p>Choose your dates, check the total and send us your request on WhatsApp. We confirm availability and send the deposit details.</p>
+      </div>
+      <div class="rules">
+        <div><i data-ic="moon"></i><span><b>$3,500 MXN per night</b>, 2-night minimum, up to 6 guests.</span></div>
+        <div><i data-ic="banknote"></i><span><b>50% deposit</b> by bank transfer to hold your dates; the rest before or on arrival.</span></div>
+        <div><i data-ic="clock"></i><span><b>Check-in from 3:00 pm</b> and check-out by 12:00 pm.</span></div>
+        <div><i data-ic="calendar-x"></i><span><b>Cancellation</b> with a deposit refund up to 14 days before.</span></div>
+        <span class="note">Times and cancellation policy are placeholders.</span>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="cal">
+        <div class="cal-head">
+          <button type="button" id="c-prev" aria-label="Previous month">‹</button>
+          <b>Availability</b>
+          <button type="button" id="c-next" aria-label="Next month">›</button>
+        </div>
+        <div class="months" id="months"></div>
+        <div class="legend"><span>Crossed out: booked</span><span>Minimum <b id="minN"></b> nights</span><span id="upd"></span></div>
+      </div>
+      <form class="form" id="book" novalidate>
+        <div class="two">
+          <label>Check-in<input type="date" id="b-in"></label>
+          <label>Check-out<input type="date" id="b-out"></label>
+        </div>
+        <div class="two">
+          <label>Guests<select id="b-guests"></select></label>
+          <label>Pets<select id="b-pets"><option value="no">No pets</option><option value="yes">With a pet</option></select></label>
+        </div>
+        <label>Your name<input type="text" id="b-name" autocomplete="name" placeholder="First and last name"></label>
+        <label>Comments<textarea id="b-notes" placeholder="Approximate arrival time, reason for your trip, questions…"></textarea></label>
+        <div class="sum" id="sum" aria-live="polite"></div>
+        <div class="acts">
+          <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+          <button class="btn ghost" type="button" id="copy">Copy message</button>
+        </div>
+        <p id="wa-fallback"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<style>
+#ubicacion .loc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+#ubicacion .ttl{justify-content:flex-start;text-align:left;margin-bottom:18px}
+.mapcard{display:block;text-decoration:none;rotate:-1.5deg;color:var(--olive)}
+.mapcard img{aspect-ratio:5/4}
+.mapcard span{display:flex;justify-content:center;align-items:center;gap:8px;padding-top:10px;font:500 12px Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#3b342c}
+.venues{list-style:none;padding:0;margin:18px 0 28px;display:grid;gap:10px}
+.venues li{display:flex;align-items:center;gap:10px}
+.venues .ic{color:var(--sage)}
+@media(max-width:860px){#ubicacion .loc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="ubicacion">
+  <div class="wrap loc">
+    <a class="mapcard polar" id="mapcard" href="#" target="_blank" rel="noopener" aria-label="Open Quinta Mae location in Google Maps">
+      <img src="img/entrada.jpg" alt="Quinta Mae entrance with a blue gate and stone wall" loading="lazy">
+      <span><i data-ic="map-pin"></i>Open in Google Maps</span>
+    </a>
+    <div>
+      <div class="ttl"><h2>Location</h2></div>
+      <p>In Colonia del Carmen, about a 15-minute drive from downtown Tepoztlán and close to several wedding and event venues.</p>
+      <ul class="venues" id="venues"></ul>
+      <a class="more" id="maplink" href="#" target="_blank" rel="noopener">Get directions <i data-ic="chevron-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<style>
+#recomendados{position:relative;min-height:clamp(540px,92vh,880px);overflow:hidden;color:#fff}
+#recomendados>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+#recomendados::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 20% 15%,rgba(30,22,14,.35),rgba(30,22,14,0) 60%),linear-gradient(180deg,rgba(30,22,14,.5),rgba(30,22,14,.28) 40%,rgba(30,22,14,.28) 60%,rgba(30,22,14,.62))}
+#recomendados .hand{position:relative;z-index:1;font:400 clamp(42px,5.2vw,74px)/1.02 "Mrs Saint Delafield",cursive;color:#fff;max-width:13ch;rotate:-5deg;transform-origin:left top;margin:0;padding:clamp(96px,9vw,130px) 0 0 max(6vw,24px);text-shadow:0 2px 6px rgba(20,14,8,.6),0 2px 26px rgba(20,14,8,.5)}
+#recomendados .foot{position:absolute;z-index:1;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding:0 max(5vw,20px) clamp(28px,4vw,44px)}
+#recomendados .lab{font:400 clamp(40px,5.4vw,72px)/.95 "Instrument Serif",serif;text-transform:uppercase;color:#fff;margin:0;text-shadow:0 2px 20px rgba(20,14,8,.4)}
+#recomendados .lab small{display:block;font:500 12px/1.6 Jost,sans-serif;letter-spacing:.18em;color:#efe6d4;margin-top:8px}
+#recomendados .btn{min-height:54px;box-shadow:0 14px 30px -14px rgba(20,14,8,.7)}
+@media(max-width:640px){#recomendados>img{object-position:center 30%}#recomendados .hand{max-width:12ch}}
+</style>
+<section id="recomendados" aria-label="Recommended places">
+  <img src="img/parcela.jpg" alt="Arch with plants and a view of the Tepozteco at Parcela, Tepoztlán" loading="lazy">
+  <p class="hand">The best of Tepoztlán, our way: where to eat, wander and unwind.</p>
+  <div class="foot">
+    <p class="lab">Local picks<small>Our list of favorites, ready for your phone</small></p>
+    <a class="btn" id="reclist" href="https://maps.app.goo.gl/fWofvsDA1aKANSBj9" target="_blank" rel="noopener"><i data-ic="map-pin"></i>See the list on Google Maps</a>
+  </div>
+</section>
+
+<style>
+#preguntas{background:var(--oat)}
+#preguntas .wrap{max-width:860px}
+#faq details{border-bottom:1px solid var(--line)}
+#faq details:first-child{border-top:1px solid var(--line)}
+#faq summary{cursor:pointer;font:400 26px/1.15 "Instrument Serif",serif;color:var(--olive);min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none}
+#faq summary::-webkit-details-marker{display:none}
+#faq summary::after{content:"+";font:300 26px Jost,sans-serif;color:var(--sage);transition:transform .2s}
+#faq details[open] summary::after{transform:rotate(45deg)}
+#faq details p{color:var(--soft);margin:0 0 22px}
+</style>
+<section class="band" id="preguntas">
+  <div class="wrap">
+    <div class="ttl"><h2>Questions</h2><span class="script">&amp; answers</span></div>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<style>
+.big-marq{font:500 12px Jost,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--sage);padding:14px 0;border-block:1px solid var(--line)}
+.big-marq div{animation-duration:60s}
+.big-marq{background:#4b5440;color:#f3ecdc;border-color:#4b5440}
+body>footer{background:#f3ebdc;color:#3b342c}
+body>footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:start}
+body>footer h3{color:#4b5440;font-size:30px}
+body>footer p{color:#5f564b}
+body>footer a{color:#3b342c}
+.flogo{display:block;width:min(170px,55%);margin-bottom:18px}
+.flogo img{display:block;width:100%;height:auto}
+.contact{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.contact li{display:flex;align-items:center;gap:10px;overflow-wrap:anywhere}
+.contact .ic{color:#7d886b}
+@media(max-width:760px){body>footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="big-marq marq" aria-hidden="true"><div id="strip2"></div></div>
+<footer class="band" style="padding-block:72px">
+  <div class="wrap">
+    <div>
+      <div class="flogo"><img src="img/logo.png" alt="Quinta Mae, Tepoztlán logo" width="420" height="518"></div>
+      <p>Stone house with a pool in Colonia del Carmen, Tepoztlán, Morelos, Mexico. Book directly with Carlos Raúl, your host.</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul class="contact"><li><i data-ic="message-circle"></i><a id="f-wa" href="#"></a></li><li><i data-ic="mail"></i><a id="f-mail" href="#"></a></li><li><i data-ic="star"></i><a id="f-air" href="#" target="_blank" rel="noopener">Reviews on Airbnb</a></li><li><i data-ic="map-pin"></i><a id="f-map" href="#" target="_blank" rel="noopener">Location on Google Maps</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+/* ====== CONFIGURACIÓN: edita aquí los datos reales de la casa ====== */
+const CFG={
+  whatsapp:'525514085948',           // número con lada de país, sin + ni espacios
+  phoneShown:'+52 55 1408 5948',
+  email:'carlos_widmer@hotmail.com',
+  airbnb:'https://www.airbnb.mx/rooms/1027081289594801827',
+  map:'https://maps.app.goo.gl/cp9xPofFVkAEsa1g6',
+  weekday:3500,                       // precio por noche (MXN)
+  weekend:3500,                       // mismo precio viernes y sábado
+  cleaning:0,                         // limpieza por estancia (0 = no se cobra)
+  minNights:2,
+  maxGuests:6,
+  weekDiscount:0,                     // descuento a partir de 7 noches (0 = sin descuento)
+  platformMarkup:0.18,                // cuánto más cuesta aprox. en plataformas (para la comparación)
+  // Noches ocupadas [primera, última], tomadas del calendario de Airbnb el 21 de diciembre de 2026.
+  busy:[['2026-12-21','2026-12-26'],['2026-12-28','2027-01-04'],['2027-01-07','2027-01-10'],['2027-01-14','2027-01-18'],['2027-03-18','2027-03-21']],
+  openUntil:'2027-04-30',            // última noche que se puede reservar por ahora
+  updated:'December 21, 2026'
+};
+const STRIP1=['Quinta Mae','Tepoztlán, Morelos','Heated pool','Up to 6 guests','Pet friendly','Book direct'];
+const STRIP2=['Book now and skip extra platform fees','Quinta Mae, a house to unplug in the Pueblo Mágico of Tepoztlán'];
+const FEATS=[['users','Room to gather','Two bedrooms, a TV room with a sofa bed and 2.5 bathrooms for up to 6 guests.'],['waves','Pool days','A heated pool with a view, two terraces beside it and grills for eating outdoors.'],['paw-print','Pets welcome','Pets are welcome. Malta and Lucas, two very friendly dogs, live at the house; let us know if you are bringing yours.']];
+const MOMENTS=[
+  {k:'Morning',when:'in the morning',t:'Coffee on the terrace',p:'Start the day with coffee on the terrace, between the garden and the stone walls. Have breakfast in the sun, read for a while or simply sit and look at the mountains.',a:['patio','Cobblestone patio with a wrought-iron table by the garden'],b:['estanque','Lily pond among plants and volcanic stone']},
+  {k:'Afternoon',when:'in the afternoon',t:'Pool, grill and garden',p:'Fire up the grill, take a dip in the heated pool, start a game in the garden or play ping pong and basketball. As the sun goes down, the front terraces have hammocks to relax among plants and volcanic stone.',a:['alberca-sol','Heated pool surrounded by trees under a blue sky'],b:['jardin','Lawn garden with a soccer goal between stone walls']},
+  {k:'Evening',when:'in the evening',t:'Dinner under the beams',p:'The living and dining room have stone walls and wooden ceilings, with a fully equipped kitchen for cooking together. Then a movie in the TV room and off to bed in the bedroom, with its balcony overlooking nature.',a:['sala-comedor','Living and dining room with volcanic stone walls and a beamed ceiling'],b:['recamara-1','Bedroom with a king bed and wooden beams']}
+];
+const FACTS=[[6,'guests'],[2,'bedrooms'],[4,'beds'],['2.5','baths']];
+const BEDS=[['bed-double','Bedroom 1','1 king bed'],['bed-single','Bedroom 2','3 single beds'],['sofa','TV room','Queen sofa bed']];
+const AMEN=[['waves','Heated pool with panoramic views'],['sun','Two terraces by the pool'],['armchair','Two front terraces with hammocks'],['trees','Gardens with valley and mountain views'],['flame','Grills'],['trophy','Basketball hoop and ping pong'],['cooking-pot','Fully equipped kitchen'],['wifi','Wi-Fi and workspace'],['car','Free parking inside the property for up to 3 cars'],['paw-print','Pets welcome; Malta and Lucas, two dogs, live here and will make you feel at home'],['tv','TV room'],['cctv','Security cameras on the outside only']];
+const GAL=[['alberca-sol','Heated pool'],['alberca-tarde','The pool at sunset'],['casa','Covered terrace by the pool'],['sala-comedor','Living and dining room'],['cocina','Equipped kitchen'],['recamara-1','Bedroom 1'],['recamara-2','Bedroom 2'],['bano-1','Full bathroom 1'],['bano-2','Full bathroom 2'],['sala-tv','TV room'],['rincon','Reading nook'],['patio','Cobblestone patio'],['estanque','Lily pond'],['jardin','Garden'],['fachada','Stone facade'],['entrada','Entrance']];
+const REVS=[["Paola","Mexico City","August 2026","We felt very much at home at Carlos's place, exactly why we chose it: peace and privacy surrounded by lots of greenery, and the warm pool is another huge plus."],["Silvia","Mexico City","November 2026","The gardens are beautifully kept and the pool was heated (at no extra cost, unlike other places). The pool is the star of the house."],["Lorena","Airbnb guest","July 2026","The house is exactly as shown in the photos. It has a wonderful garden where you can spend a few lovely days with family."],["Blanca","Mexico City","March 2026","I totally recommend this place, especially if you are going to a wedding at Xolatlaco; we were literally 3 minutes away."],["Farid","Mexico City","February 2026","The house is very spacious and everything is spotless. We also loved the outdoor areas because our dog could play to her heart's content."],["Gabriela","Ciudad López Mateos","April 2026","It was the best choice to celebrate my birthday with my loved ones."],["Jose","Santiago de Querétaro","October 2026","A lovely house with spectacular greenery and a beautiful pool."]]; // reseñas reales de Airbnb, textuales
+const REC_COMER=[["El Ciruelo", "Restaurante mexicano", "Un restaurante gourmet con un menú que cambia cada estación. Destacan la sopa de lima, enchiladas de pato en pipián, pechuga rellena de plátano macho y el helado de higo con mezcal."], ["Los Colorines", "Restaurante mexicano", "Más de 30 años de tradición con platillos como sopa de hongos, sopa de lentejas con plátano macho, huauzontles, cecina de Yecapixtla y tortitas de colorín."], ["Parcela Restaurante", "Restaurante", "Una experiencia culinaria con ingredientes de su propia producción orgánica. Es recomendable reservar."], ["La Sandía Azul", "Restaurante mexicano", "Otra excelente opción para disfrutar de auténtica comida mexicana."], ["Cecina Don Armando", "Taquería", "Un lugar rústico y sencillo, pero con los mejores tacos de cecina de la zona. ¡No te los pierdas!"], ["El Retoño del Mango", "Pizzería", "Especializado en pizzas y pastas, a la vuelta de El Pan Nuestro."], ["El Pan Nuestro Gourmet", "Cafetería", "Ideal para desayunar, comer o disfrutar un café con pastel en su hermosa terraza, con comida gourmet y alta repostería."], ["Rustique Pan y Café", "Cafetería", "Opción accesible para desayunar o disfrutar un café con pan casero."], ["Tepoznieves Matriz", "Heladería", "Famoso por su historia y sus más de 130 sabores de nieve. Prueba la Nieve de Chinelo o la Nieve de Xicun."], ["Cacao Chocolatería Mexicana", "Chocolatería", "Un imperdible para los amantes del chocolate: pirámides de chocolate con chile piquín, trufas de tequila y galletas cubiertas."]];
+const REC_EXPLORAR=[["Amatlán de Quetzalcóatl", "Pueblo cercano", "Guías especializados en ecoturismo que te llevan a pozas de agua cristalina, el Cerro de la Ventana, La Puerta y la selva baja de la región."], ["Santo Domingo Ocotitlán", "Pueblo cercano", "Perfecto para los exploradores, con impresionantes cuevas con estalactitas."], ["Cascada de los Venaditos", "Naturaleza", "En temporada de lluvias se llena de vida con una hermosa cascada, y en las faldas del cerro hay pinturas rupestres."], ["Posada del Tepozteco", "Temazcal", "Increíble para un temazcal."]];
+const VENUES=['Xolatlaco','Piedra Viva','Casa de Agua','Castillo de Piedras Vivas'];
+const FAQ=[['Is it safe to book directly?','Yes. We send you a written confirmation with your dates, total and policies, plus a receipt for your deposit. Before booking you can read the house\'s 61 reviews on Airbnb.'],['How do I pay?','By bank transfer. We send you the details once availability is confirmed. If you need an invoice (factura), let us know when you request your booking.'],['Why is it cheaper than Airbnb?','Because we pay no platform commission and you pay no service fee. We pass those savings on to you.'],['How many people can stay?','Up to 6 guests. The minimum stay is 2 nights.'],['Can I bring my pet?','Yes, pets are welcome. Please note that two dogs, Malta and Lucas, live at the house; let us know in your request so we can get everything ready.'],['Is there parking?','Yes, the house has free parking inside the property, with room for up to 3 cars.'],['Where is the house?','In Colonia del Carmen, about a 15-minute drive from downtown Tepoztlán. You can open the location in Google Maps from the Location section.']];
+
+const $=i=>document.getElementById(i);
+const ICONS={"leaf":"<path d=\"M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z\"/> <path d=\"M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12\"/>","waves": "<path d=\"M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\"/> <path d=\"M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\"/> <path d=\"M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\"/>", "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\"/> <path d=\"M12 2v2\"/> <path d=\"M12 20v2\"/> <path d=\"m4.93 4.93 1.41 1.41\"/> <path d=\"m17.66 17.66 1.41 1.41\"/> <path d=\"M2 12h2\"/> <path d=\"M20 12h2\"/> <path d=\"m6.34 17.66-1.41 1.41\"/> <path d=\"m19.07 4.93-1.41 1.41\"/>", "armchair": "<path d=\"M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3\"/> <path d=\"M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z\"/> <path d=\"M5 18v2\"/> <path d=\"M19 18v2\"/>", "trees": "<path d=\"M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z\"/> <path d=\"M7 16v6\"/> <path d=\"M13 19v3\"/> <path d=\"M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5\"/>", "flame": "<path d=\"M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z\"/>", "trophy": "<path d=\"M6 9H4.5a2.5 2.5 0 0 1 0-5H6\"/> <path d=\"M18 9h1.5a2.5 2.5 0 0 0 0-5H18\"/> <path d=\"M4 22h16\"/> <path d=\"M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22\"/> <path d=\"M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22\"/> <path d=\"M18 2H6v7a6 6 0 0 0 12 0V2Z\"/>", "cooking-pot": "<path d=\"M2 12h20\"/> <path d=\"M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8\"/> <path d=\"m4 8 16-4\"/> <path d=\"m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8\"/>", "wifi": "<path d=\"M12 20h.01\"/> <path d=\"M2 8.82a15 15 0 0 1 20 0\"/> <path d=\"M5 12.859a10 10 0 0 1 14 0\"/> <path d=\"M8.5 16.429a5 5 0 0 1 7 0\"/>", "car": "<path d=\"M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2\"/> <circle cx=\"7\" cy=\"17\" r=\"2\"/> <path d=\"M9 17h6\"/> <circle cx=\"17\" cy=\"17\" r=\"2\"/>", "paw-print": "<circle cx=\"11\" cy=\"4\" r=\"2\"/> <circle cx=\"18\" cy=\"8\" r=\"2\"/> <circle cx=\"20\" cy=\"16\" r=\"2\"/> <path d=\"M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z\"/>", "tv": "<rect width=\"20\" height=\"15\" x=\"2\" y=\"7\" rx=\"2\" ry=\"2\"/> <polyline points=\"17 2 12 7 7 2\"/>", "cctv": "<path d=\"M16.75 12h3.632a1 1 0 0 1 .894 1.447l-2.034 4.069a1 1 0 0 1-1.708.134l-2.124-2.97\"/> <path d=\"M17.106 9.053a1 1 0 0 1 .447 1.341l-3.106 6.211a1 1 0 0 1-1.342.447L3.61 12.3a2.92 2.92 0 0 1-1.3-3.91L3.69 5.6a2.92 2.92 0 0 1 3.92-1.3z\"/> <path d=\"M2 19h3.76a2 2 0 0 0 1.8-1.1L9 15\"/> <path d=\"M2 21v-4\"/> <path d=\"M7 9h.01\"/>", "users": "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/> <circle cx=\"9\" cy=\"7\" r=\"4\"/> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/> <path d=\"M16 3.13a4 4 0 0 1 0 7.75\"/>", "bed-double": "<path d=\"M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8\"/> <path d=\"M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4\"/> <path d=\"M12 4v6\"/> <path d=\"M2 18h20\"/>", "bed-single": "<path d=\"M3 20v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8\"/> <path d=\"M5 10V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4\"/> <path d=\"M3 18h18\"/>", "sofa": "<path d=\"M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3\"/> <path d=\"M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z\"/> <path d=\"M4 18v2\"/> <path d=\"M20 18v2\"/> <path d=\"M12 4v9\"/>", "bath": "<path d=\"M10 4 8 6\"/> <path d=\"M17 19v2\"/> <path d=\"M2 12h20\"/> <path d=\"M7 19v2\"/> <path d=\"M9 5 7.621 3.621A2.121 2.121 0 0 0 4 5v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5\"/>", "bed": "<path d=\"M2 4v16\"/> <path d=\"M2 8h18a2 2 0 0 1 2 2v10\"/> <path d=\"M2 17h20\"/> <path d=\"M6 8v9\"/>", "clock": "<circle cx=\"12\" cy=\"12\" r=\"10\"/> <polyline points=\"12 6 12 12 16 14\"/>", "banknote": "<rect width=\"20\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\"/> <circle cx=\"12\" cy=\"12\" r=\"2\"/> <path d=\"M6 12h.01M18 12h.01\"/>", "calendar-x": "<path d=\"M8 2v4\"/> <path d=\"M16 2v4\"/> <rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/> <path d=\"M3 10h18\"/> <path d=\"m14 14-4 4\"/> <path d=\"m10 14 4 4\"/>", "mountain": "<path d=\"m8 3 4 8 5-5 5 15H2L8 3z\"/>", "church": "<path d=\"M10 9h4\"/> <path d=\"M12 7v5\"/> <path d=\"M14 22v-4a2 2 0 0 0-4 0v4\"/> <path d=\"M18 22V5.618a1 1 0 0 0-.553-.894l-4.553-2.277a2 2 0 0 0-1.788 0L6.553 4.724A1 1 0 0 0 6 5.618V22\"/> <path d=\"m18 7 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.618a1 1 0 0 1 .553-.894L6 7\"/>", "store": "<path d=\"m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7\"/> <path d=\"M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8\"/> <path d=\"M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4\"/> <path d=\"M2 7h20\"/> <path d=\"M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7\"/>", "landmark": "<line x1=\"3\" x2=\"21\" y1=\"22\" y2=\"22\"/> <line x1=\"6\" x2=\"6\" y1=\"18\" y2=\"11\"/> <line x1=\"10\" x2=\"10\" y1=\"18\" y2=\"11\"/> <line x1=\"14\" x2=\"14\" y1=\"18\" y2=\"11\"/> <line x1=\"18\" x2=\"18\" y1=\"18\" y2=\"11\"/> <polygon points=\"12 2 20 7 4 7\"/>", "map-pin": "<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\"/> <circle cx=\"12\" cy=\"10\" r=\"3\"/>", "navigation": "<polygon points=\"3 11 22 2 13 21 11 13 3 11\"/>", "message-circle": "<path d=\"M7.9 20A9 9 0 1 0 4 16.1L2 22Z\"/>", "mail": "<rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/> <path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/>", "star": "<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\"/>", "party-popper": "<path d=\"M5.8 11.3 2 22l10.7-3.79\"/> <path d=\"M4 3h.01\"/> <path d=\"M22 8h.01\"/> <path d=\"M15 2h.01\"/> <path d=\"M22 20h.01\"/> <path d=\"m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10\"/> <path d=\"m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17\"/> <path d=\"m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7\"/> <path d=\"M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z\"/>", "calendar-check": "<path d=\"M8 2v4\"/> <path d=\"M16 2v4\"/> <rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/> <path d=\"M3 10h18\"/> <path d=\"m9 16 2 2 4-4\"/>", "percent": "<line x1=\"19\" x2=\"5\" y1=\"5\" y2=\"19\"/> <circle cx=\"6.5\" cy=\"6.5\" r=\"2.5\"/> <circle cx=\"17.5\" cy=\"17.5\" r=\"2.5\"/>", "moon": "<path d=\"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z\"/>", "check": "<path d=\"M20 6 9 17l-5-5\"/>", "chevron-right": "<path d=\"m9 18 6-6-6-6\"/>", "quote": "<path d=\"M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z\"/> <path d=\"M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z\"/>"};
+const ic=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]||''}</svg>`;
+const money=n=>'$'+Math.round(n).toLocaleString('en-US')+' MXN';
+const short=n=>'$'+Math.round(n).toLocaleString('en-US');
+const pad=n=>String(n).padStart(2,'0');
+const key=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parse=s=>{if(!s)return null;const[y,m,d]=s.split('-').map(Number);return y?new Date(y,m-1,d):null};
+const addD=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const today=new Date();today.setHours(0,0,0,0);
+const fmt=d=>d.toLocaleDateString('en-US',{weekday:'short',day:'numeric',month:'short'});
+const busy=new Set();CFG.busy.forEach(([a,b])=>{for(let d=parse(a);d<=parse(b);d=addD(d,1))busy.add(key(d))});
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+
+/* precio */
+function quote(a,b){
+  if(!a||!b||b<=a)return{err:'Choose a check-out date after your check-in.'};
+  if(a<today)return{err:'That check-in date has already passed.'};
+  let nights=0,base=0,clash=null;
+  for(let d=new Date(a);d<b;d=addD(d,1)){nights++;const w=d.getDay();base+=(w===5||w===6)?CFG.weekend:CFG.weekday;if(busy.has(key(d))&&!clash)clash=d}
+  if(clash)return{err:`The night of ${fmt(clash)} is already booked. Please try other dates.`};
+  if(CFG.openUntil&&addD(b,-1)>parse(CFG.openUntil))return{err:`For now we take bookings until ${parse(CFG.openUntil).toLocaleDateString('en-US',{day:'numeric',month:'long',year:'numeric'})}. For later dates, message us on WhatsApp.`};
+  if(nights<CFG.minNights)return{err:`The minimum stay is ${CFG.minNights} nights.`};
+  const disc=nights>=7?base*CFG.weekDiscount:0;
+  const total=base-disc+CFG.cleaning;
+  return{nights,base,disc,total,platform:total*(1+CFG.platformMarkup)};
+}
+
+/* contenido */
+const strip=(id,arr,sep)=>{const one=arr.map(t=>`<span>${t}</span><span>${sep}</span>`).join('');$(id).innerHTML=one+one};
+strip('strip1',[...STRIP1,...STRIP1],'—');strip('strip2',[...STRIP2,...STRIP2],'—');
+$('feats').innerHTML=FEATS.map(([i,t,d])=>`<div>${ic(i)}<h3>${t}</h3><p>${d}</p></div>`).join('');
+$('facts').innerHTML=FACTS.map(([n,t])=>`<div><b>${n}</b><span>${t}</span></div>`).join('');
+$('beds').innerHTML=BEDS.map(([i,t,d])=>`<div>${ic(i)}<b>${t}</b><span>${d}</span></div>`).join('');
+$('amen').innerHTML=AMEN.map(([i,a])=>`<li>${ic(i)}<span>${a}</span></li>`).join('');
+$('gal').innerHTML=GAL.map(([f,t],i)=>`<figure data-i="${i}"><button type="button" data-i="${i}" aria-label="${t}"><img src="img/${f}.jpg" alt="${t}" loading="lazy"></button><span class="badge" aria-hidden="true">${ic('leaf')}</span></figure>`).join('');
+$('revs').innerHTML=REVS.map(([n,c,f,t])=>`<blockquote>${ic('quote')}<p>“${t}”</p><footer><b>${n}</b>${c}, ${f}</footer></blockquote>`).join('');
+$('venues').innerHTML=VENUES.map(v=>`<li>${ic('party-popper')}${v}</li>`).join('');
+$('faq').innerHTML=FAQ.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+$('p-big').innerHTML=`${short(CFG.weekday)}<small>MXN per night</small>`;
+$('p-list').innerHTML=[['Minimum stay',CFG.minNights+' nights'],['Capacity','Up to '+CFG.maxGuests+' guests'],['Service fee','$0'],['Deposit','50%']].map(([a,b])=>`<li><span>${a}</span><span>${b}</span></li>`).join('');
+$('minN').textContent=CFG.minNights;
+$('upd').textContent='Availability as of '+CFG.updated;
+{const fri=addD(today,((5-today.getDay())+7)%7||7);const q=quote(fri,addD(fri,3));
+ $('opt-direct').textContent=`${short(CFG.weekday)} MXN per night, no service fee. On a long weekend you save about ${short(3*CFG.weekday*CFG.platformMarkup)} MXN compared with booking platforms.`;}
+const gOpts=Array.from({length:CFG.maxGuests},(_,i)=>`<option value="${i+1}">${i+1} ${i?'guests':'guest'}</option>`).join('');
+$('b-guests').innerHTML=gOpts;$('b-guests').value=Math.min(4,CFG.maxGuests);
+$('f-wa').textContent=CFG.phoneShown;$('f-wa').href=$('hx').href='https://wa.me/'+CFG.whatsapp;
+$('f-mail').textContent=CFG.email;$('f-mail').href='mailto:'+CFG.email;
+$('f-air').href=$('air1').href=$('air3').href=CFG.airbnb;
+$('f-map').href=$('mapcard').href=$('maplink').href=CFG.map;
+const recCard=([n,c,d])=>`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(n+' Tepoztlán Morelos')}" target="_blank" rel="noopener"><small>${c}</small><b>${n}</b><p>${d}</p><span>${ic('map-pin')}View on map</span></a>`;
+
+document.querySelectorAll('[data-ic]').forEach(e=>e.outerHTML=ic(e.dataset.ic));
+
+/* encabezado sólido al bajar */
+const hdr=$('hdr');const onS=()=>hdr.classList.toggle('solid',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+
+/* un día: pestañas */
+let mi=0;
+function drawMoment(){
+  $('tabs').innerHTML=MOMENTS.map((m,i)=>`<button type="button" role="tab" data-m="${i}" aria-selected="${i===mi}">${m.k}</button>`).join('');
+  const m=MOMENTS[mi];
+  $('moment').innerHTML=`<div><p class="when">${m.when}</p><h3>${m.t}</h3><p>${m.p}</p><a class="more" style="color:#fff" href="#reservar">Book your stay ${ic('chevron-right')}</a></div><div class="ph"><img src="img/${m.a[0]}.jpg" alt="${m.a[1]}"><figure class="polar" style="margin:0"><img src="img/${m.b[0]}.jpg" alt="${m.b[1]}"></figure></div>`;
+}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(!b)return;mi=+b.dataset.m;drawMoment()});
+drawMoment();
+
+/* calendario */
+let view=new Date(today.getFullYear(),today.getMonth(),1);
+const wd=['M','T','W','T','F','S','S'];
+function month(m){
+  const first=new Date(m.getFullYear(),m.getMonth(),1),off=(first.getDay()+6)%7,n=new Date(m.getFullYear(),m.getMonth()+1,0).getDate();
+  const a=parse($('b-in').value),b=parse($('b-out').value);
+  let cells=wd.map(x=>`<span class="wd">${x}</span>`).join('')+'<span></span>'.repeat(off);
+  for(let i=1;i<=n;i++){const d=new Date(m.getFullYear(),m.getMonth(),i),k=key(d);
+    const cls=[busy.has(k)?'busy':'',CFG.openUntil&&d>parse(CFG.openUntil)?'closed':'',a&&+d===+a||b&&+d===+b?'sel':'',a&&b&&d>a&&d<b?'inr':''].join(' ');
+    cells+=`<button type="button" data-d="${k}" class="${cls}" ${d<today?'disabled':''} aria-label="${d.toLocaleDateString('en-US',{dateStyle:'full'})}${busy.has(k)?', booked':''}">${i}</button>`}
+  return `<div class="month"><h4>${m.toLocaleDateString('en-US',{month:'long',year:'numeric'})}</h4><div class="days">${cells}</div></div>`;
+}
+function drawCal(){$('months').innerHTML=month(view)+month(new Date(view.getFullYear(),view.getMonth()+1,1));$('c-prev').disabled=view<=new Date(today.getFullYear(),today.getMonth(),1)}
+$('c-prev').addEventListener('click',()=>{view=new Date(view.getFullYear(),view.getMonth()-1,1);drawCal()});
+$('c-next').addEventListener('click',()=>{view=new Date(view.getFullYear(),view.getMonth()+1,1);drawCal()});
+$('months').addEventListener('click',e=>{const k=e.target.closest('button')?.dataset.d;if(!k)return;
+  const a=parse($('b-in').value),b=parse($('b-out').value),d=parse(k);
+  if(!a||b||d<=a){$('b-in').value=k;$('b-out').value=''}else{$('b-out').value=k}
+  update()});
+
+/* resumen + mensaje */
+let msg='';
+function update(){
+  const a=parse($('b-in').value),b=parse($('b-out').value),g=$('b-guests').value;
+  drawCal();
+  const wa=$('wa');
+  if(!a){$('sum').innerHTML='<p class="msg">Choose your check-in date on the calendar.</p>';wa.removeAttribute('href');msg='';return}
+  if(!b){$('sum').innerHTML='<p class="msg">Now choose your check-out date.</p>';wa.removeAttribute('href');msg='';return}
+  const q=quote(a,b);
+  if(q.err){$('sum').innerHTML=`<p class="msg">${q.err}</p>`;wa.removeAttribute('href');msg='';return}
+  $('sum').innerHTML=`<table><tr><td>${q.nights} nights (${fmt(a)} – ${fmt(b)})</td><td>${money(q.base)}</td></tr>${q.disc?`<tr><td>Weekly discount</td><td>−${money(q.disc)}</td></tr>`:''}${CFG.cleaning?`<tr><td>Cleaning</td><td>${money(CFG.cleaning)}</td></tr>`:''}<tr class="tot"><td>Total</td><td>${money(q.total)}</td></tr><tr><td>Deposit to hold (50%)</td><td>${money(q.total/2)}</td></tr></table>`;
+  const name=$('b-name').value.trim(),notes=$('b-notes').value.trim();
+  msg=`Hi! I'd like to book Quinta Mae.\n\nCheck-in: ${fmt(a)}\nCheck-out: ${fmt(b)}\nNights: ${q.nights}\nGuests: ${g}\nPets: ${$('b-pets').value}\nEstimated total: ${money(q.total)}`+(name?`\nName: ${name}`:'')+(notes?`\nComments: ${notes}`:'');
+  wa.href='https://wa.me/'+CFG.whatsapp+'?text='+encodeURIComponent(msg);
+  $('wa-fallback').textContent=`If WhatsApp doesn't open, copy the message and send it to ${CFG.phoneShown} or ${CFG.email}.`;
+}
+['b-in','b-out','b-guests','b-pets','b-name','b-notes'].forEach(i=>$(i).addEventListener('input',update));
+$('wa').addEventListener('click',e=>{if(!msg){e.preventDefault();update()}});
+$('copy').addEventListener('click',async()=>{if(!msg){update();return}try{await navigator.clipboard.writeText(msg);$('copy').textContent='Message copied'}catch{$('copy').textContent='Could not copy'}setTimeout(()=>$('copy').textContent='Copy message',2200)});
+$('b-in').min=$('b-out').min=key(today);
+
+/* galería + visor */
+const gal=$('gal'),figs=[...gal.children];let gi=0;
+const center=(i,smooth=true)=>{gi=Math.max(0,Math.min(figs.length-1,i));const f=figs[gi];gal.scrollTo({left:f.offsetLeft-(gal.clientWidth-f.offsetWidth)/2,behavior:smooth?reduce:'auto'})};
+const mark=()=>{const mid=gal.scrollLeft+gal.clientWidth/2;let best=0,bd=1e9;figs.forEach((f,i)=>{const d=Math.abs(f.offsetLeft+f.offsetWidth/2-mid);if(d<bd){bd=d;best=i}});gi=best;figs.forEach((f,i)=>f.classList.toggle('on',i===best));$('gcap-t').textContent=GAL[best][1];$('gcap-n').textContent=(best+1)+' of '+GAL.length};
+let raf=0;gal.addEventListener('scroll',()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(mark)},{passive:true});
+const step=d=>center(gi+d);
+$('g-prev').addEventListener('click',()=>step(-1));$('g-next').addEventListener('click',()=>step(1));
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+const gro=new ResizeObserver(()=>{center(gi,false);mark()});gro.observe(gal);
+center(1,false);mark();addEventListener('load',()=>{center(gi,false);mark()});
+let cur=0;const lb=$('lb');
+const show=i=>{cur=(i+GAL.length)%GAL.length;const[f,t]=GAL[cur];$('lb-img').src='img/'+f+'.jpg';$('lb-img').alt=t;$('lb-cap').textContent=t};
+gal.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const i=+b.dataset.i;if(i!==gi){center(i);return}show(i);try{lb.showModal()}catch{lb.setAttribute('open','')}});
+$('lb-prev').addEventListener('click',()=>show(cur-1));$('lb-next').addEventListener('click',()=>show(cur+1));
+$('lb-x').addEventListener('click',()=>lb.close?lb.close():lb.removeAttribute('open'));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+
+update();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
